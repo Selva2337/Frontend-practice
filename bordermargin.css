@@ -1,0 +1,16 @@
+h1{
+   border-top: 10px dotted black ;
+   border-right: 10px dotted red;
+   border-left: 40px;
+   border-bottom: 10px;
+   box-sizing: border-box;
+   width: 20px;
+   padding-left: 30px;
+   margin-top: 50px;
+}
+a:hover{
+    color: blue;
+}
+a:visited{
+    color: pink;
+}
